@@ -1,22 +1,28 @@
-# Crail AI
+<h1 align="center">Crail</h1>
 
-Crail AI is a desktop platform that seamlessly integrates AI into your daily workflow, helping you work smarter and faster. Our mission is to make advanced AI accessible and practical for everyday tasks.
+<p align="center"><b>Your people already work with AI. Now your company can too.</b><br>
+Crail turns every employee's assistant into one coordinated organisation: shared customers, shared commitments, shared decisions, and every number you can trust.</p>
 
-## What We Do
+<p align="center">
+  <a href="https://www.crail.ai">crail.ai</a> ·
+  <a href="https://www.crail.ai/directory">Crail Index</a> ·
+  <a href="https://www.crail.ai/early-access">Early access</a> ·
+  <a href="mailto:support@crail.ai">support@crail.ai</a>
+</p>
 
-- **Desktop AI Integration**: Our flagship product brings powerful AI capabilities directly to your desktop environment, eliminating the need to switch between applications.
+---
 
-- **Visual Language Models**: We specialize in developing and implementing cutting-edge visual language models that can understand, interpret, and generate content based on both text and visual inputs.
+### What changes with Crail
 
-- **Model Deployment**: We provide enterprise-grade solutions for deploying AI models in various environments, ensuring performance, reliability, and security.
+- **Everyone works their way. The company stays in sync.** Each person keeps their own assistant and methods. Customers, commitments and decisions are shared.
+- **Nothing falls through the cracks.** Every promise to customers, suppliers and colleagues has an owner and a date, and is followed through.
+- **Every number has a story.** See where any figure came from, what it was based on, and who approved it.
+- **Start alongside what you already use.** Crail works with your existing systems from day one. You move only when you are ready.
 
-- **Agentic Workflows**: Our customer-focused agentic systems automate complex task sequences, adapting to your specific needs and learning from your preferences.
+### Crail Index
 
-## Get Involved
+The [Crail Index](https://www.crail.ai/directory) is our independent, agent-readable directory of enterprise software: pricing, AI-assistant support and agent-readiness for every vendor. It is verified and dated, and no vendor can pay to rank. It is machine-readable through [`llms.txt`](https://www.crail.ai/llms.txt) and a [JSON API](https://www.crail.ai/api/vendors.json).
 
-- Check out our documentation to integrate Crail AI into your workflow
-- Explore our open-source contributions
-- Join our community discussions
-- Report issues or suggest features
+### Security
 
-Follow us for updates on the latest in AI integration technology!
+Found a vulnerability? Please follow our [security policy](https://github.com/crail-ai/.github/blob/main/SECURITY.md) and report it privately.
