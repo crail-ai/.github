@@ -1,6 +1,13 @@
-<h1 align="center">Crail</h1>
+<p align="center">
+  <a href="https://www.crail.ai">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+      <img alt="Crail: Your people already work with AI. Now your company can too." src="assets/banner-light.png" width="100%">
+    </picture>
+  </a>
+</p>
 
-<p align="center"><b>Your people already work with AI. Now your company can too.</b><br>
+<p align="center">
 Crail turns every employee's assistant into one coordinated organisation: shared customers, shared commitments, shared decisions, and every number you can trust.</p>
 
 <p align="center">
