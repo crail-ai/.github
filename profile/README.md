@@ -5,8 +5,8 @@ Crail turns every employee's assistant into one coordinated organisation: shared
 
 <p align="center">
   <a href="https://www.crail.ai">crail.ai</a> ·
-  <a href="https://www.crail.ai/directory">Crail Index</a> ·
-  <a href="https://www.crail.ai/early-access">Early access</a> ·
+  <a href="https://www.crail.ai/categories">Crail Index</a> ·
+  <a href="https://www.crail.ai/contact">Contact</a> ·
   <a href="mailto:support@crail.ai">support@crail.ai</a>
 </p>
 
@@ -21,7 +21,7 @@ Crail turns every employee's assistant into one coordinated organisation: shared
 
 ### Crail Index
 
-The [Crail Index](https://www.crail.ai/directory) is our independent, agent-readable directory of enterprise software: pricing, AI-assistant support and agent-readiness for every vendor. It is verified and dated, and no vendor can pay to rank. It is machine-readable through [`llms.txt`](https://www.crail.ai/llms.txt) and a [JSON API](https://www.crail.ai/api/vendors.json).
+The [Crail Index](https://www.crail.ai/categories) is our independent, agent-readable directory of enterprise software: pricing, AI-assistant support and agent-readiness for every vendor. It is verified and dated, and no vendor can pay to rank. It is machine-readable through [`llms.txt`](https://www.crail.ai/llms.txt) and a [JSON API](https://www.crail.ai/api/vendors.json).
 
 ### Security
 
